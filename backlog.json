@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T14:48:31.235Z",
+ "updatedAt": "2026-12-30T14:55:35.109Z",
  "total": 457,
  "items": [
   {
@@ -15,7 +15,10 @@
     "done": true
    },
    "hashnode": {
-    "done": false
+    "done": false,
+    "lastError": "canonical check failed: HTTP 404, page canonical (none), expected https://pemlix.com/blog/how-to-switch-lead-qualification-services-providers after 30 attempts/94s (delete failed: HTTP 404, post may still be live)",
+    "canonicalOk": false,
+    "lastAttemptAt": "2026-12-30T14:55:35.109Z"
    },
    "substack": {
     "done": false,
@@ -34,7 +37,10 @@
     "done": true
    },
    "hashnode": {
-    "done": false
+    "done": false,
+    "lastError": "canonical check failed: HTTP 404, page canonical (none), expected https://pemlix.com/blog/lead-qualification-services-alternatives-compared after 30 attempts/95s (delete failed: HTTP 404, post may still be live)",
+    "canonicalOk": false,
+    "lastAttemptAt": "2026-12-30T14:55:35.109Z"
    },
    "substack": {
     "done": false,
@@ -95,9 +101,9 @@
    "flipboard": true,
    "medium": {
     "done": true,
-    "url": "https://medium.com/@Pemlix/lead-qualification-services-checklist-for-ecommerce-brands-8e00674b3a8a",
-    "storyId": "8e00674b3a8a",
-    "at": "2026-12-30T14:48:31.235Z"
+    "url": "https://medium.com/@Pemlix/lead-qualification-services-checklist-for-ecommerce-brands-06764626e25d",
+    "storyId": "06764626e25d",
+    "at": "2026-12-30T14:55:35.109Z"
    },
    "hashnode": {
     "done": false
@@ -117,9 +123,9 @@
    "flipboard": true,
    "medium": {
     "done": true,
-    "url": "https://medium.com/@Pemlix/lead-qualification-services-mistakes-to-avoid-pemlix-eb396801e4a1",
-    "storyId": "eb396801e4a1",
-    "at": "2026-12-30T14:48:31.235Z"
+    "url": "https://medium.com/@Pemlix/lead-qualification-services-mistakes-to-avoid-pemlix-f9ce7689b77c",
+    "storyId": "f9ce7689b77c",
+    "at": "2026-12-30T14:55:35.109Z"
    },
    "hashnode": {
     "done": false
