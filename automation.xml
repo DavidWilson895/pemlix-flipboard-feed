@@ -5,7 +5,7 @@
     <link>https://pemlix.com/blog</link>
     <description><![CDATA[Automation, CRM, software and scaling playbooks to streamline B2B growth operations.]]></description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:27:29 +0000</lastBuildDate>
     <atom:link href="https://davidwilson895.github.io/pemlix-flipboard-feed/automation.xml" rel="self" type="application/rss+xml" />
     <item>
       <title><![CDATA[Outsourcing vs Automation: Key Differences for SMBs]]></title>
@@ -236,6 +236,66 @@
       <category><![CDATA[General]]></category>
       <description><![CDATA[Customer Relationship Management (CRM) is fundamental for small businesses aiming to attract, retain, and grow their customer base. A robust CRM strategy aligns sales, marketing, and service teams, facilitating lead identification and leveraging data for personalized customer service at scale. However, for many small and medium-sized businesses (SMBs), establishing and maintaining a comprehensive CRM system presents…]]></description>
       <enclosure url="https://images.pexels.com/photos/7682205/pexels-photo-7682205.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Outsourcing vs Automation: Which Is Better?]]></title>
+      <link>https://pemlix.com/blog/outsourcing-vs-automation-which-is-better</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/outsourcing-vs-automation-which-is-better</guid>
+      <pubDate>Sat, 24 Oct 2026 10:37:40 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Back-Office & Data Precision]]></category>
+      <description><![CDATA[In the modern operational landscape, small and medium-sized businesses (SMBs) face a critical strategic choice: should they invest in outsourcing or rely on technology-driven automation to streamline their workflows? While both paths promise enhanced efficiency and cost reduction, they address different operational bottlenecks. Outsourcing involves delegating specific business functions—such as customer support…]]></description>
+      <enclosure url="https://images.pexels.com/photos/7693692/pexels-photo-7693692.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[10% Software Comparisons: Navigating SaaS Disruption]]></title>
+      <link>https://pemlix.com/blog/10-software-comparisons</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/10-software-comparisons</guid>
+      <pubDate>Tue, 13 Oct 2026 12:31:44 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Process Automation & Delivery Pods]]></category>
+      <description><![CDATA[A sudden repricing in public software markets wiped out $500 billion across the Nasdaq 100 over a single 48-hour period. Investors reacted to a structural shift in how software gets built and maintained: autonomous coding agents and prompt-based engineering are deflating legacy software economics. Tools like Claude Code generated $1 billion in run-rate revenue within their first six months of public availability…]]></description>
+      <enclosure url="https://images.pexels.com/photos/6424583/pexels-photo-6424583.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Custom Integration vs Zapier: SMB Architecture Guide]]></title>
+      <link>https://pemlix.com/blog/custom-integration-vs-zapier</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/custom-integration-vs-zapier</guid>
+      <pubDate>Sat, 10 Oct 2026 12:31:38 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Process Automation & Delivery Pods]]></category>
+      <description><![CDATA[Modern small and mid-sized businesses (SMBs) run on decoupled software stacks. A typical growth-stage firm balances HubSpot for customer relationship management, Xero or QuickBooks for accounting, Stripe for billing, Jira for project tracking, and Zendesk for customer tickets. When these platforms operate in isolation, teams absorb high operational drag through manual data re-entry, record discrepancies, and…]]></description>
+      <enclosure url="https://images.pexels.com/photos/6424583/pexels-photo-6424583.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Custom Software vs SaaS: Build vs Buy Guide for Growing SMBs]]></title>
+      <link>https://pemlix.com/blog/custom-software-vs-saas</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/custom-software-vs-saas</guid>
+      <pubDate>Sat, 10 Oct 2026 10:31:41 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Process Automation & Delivery Pods]]></category>
+      <description><![CDATA[The global Software as a Service (SaaS) market is projected to expand from $408.21 billion in 2025 to $1,251.35 billion by 2034, registering a compound annual growth rate of 13.32% according to Precedence Research. For growing small and mid-sized businesses, this rapid expansion creates an operational dilemma: should you buy an existing platform or build custom software tailored to your specific workflows? Known…]]></description>
+      <enclosure url="https://images.pexels.com/photos/7988079/pexels-photo-7988079.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Outsourcing vs Automation: AI’s Impact on SMBs]]></title>
+      <link>https://pemlix.com/blog/outsourcing-vs-automation</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/outsourcing-vs-automation</guid>
+      <pubDate>Wed, 07 Oct 2026 12:30:58 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Back-Office & Data Precision]]></category>
+      <description><![CDATA[Outsourcing vs Automation: AI’s Impact on SMBs For decades, outsourcing has been a cornerstone of operational efficiency for SMBs, driven by the economic advantage of lower-cost labor markets. However, generative AI is now disrupting this model by automating many routine, rules-based tasks that were once outsourced. According to a Harvard Business Review article by Abhinav Agrawal, AI is rewriting the economics of…]]></description>
+      <enclosure url="https://images.pexels.com/photos/7793722/pexels-photo-7793722.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Messy CRM Data: Proven Causes, Cleanup Methods, & Controls]]></title>
+      <link>https://pemlix.com/blog/why-is-my-crm-data-so-messy</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/why-is-my-crm-data-so-messy</guid>
+      <pubDate>Sun, 04 Oct 2026 14:35:25 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[CRM Workflows & Data Hygiene]]></category>
+      <description><![CDATA[CRM data becomes messy when the people, processes, and systems feeding it change faster than the rules governing it. A contact changes roles, a company is acquired, a form accepts incomplete information, or a new integration creates duplicate records. Over time, the CRM becomes a collection of outdated and inconsistent facts rather than a dependable source of operational context. That matters because lean teams…]]></description>
+      <enclosure url="https://images.pexels.com/photos/3359003/pexels-photo-3359003.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
