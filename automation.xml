@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title><![CDATA[Automation Playbook — Pemlix]]></title>
+    <link>https://pemlix.com/blog</link>
+    <description><![CDATA[Automation, scaling and tool comparisons to streamline B2B growth operations.]]></description>
+    <language>en-gb</language>
+    <lastBuildDate>Wed, 30 Dec 2026 14:02:33 +0000</lastBuildDate>
+    <atom:link href="https://davidwilson895.github.io/pemlix-flipboard-feed/automation.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[Lead Qualification Services Alternatives Compared]]></title>
+      <link>https://pemlix.com/blog/lead-qualification-services-alternatives-compared</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/lead-qualification-services-alternatives-compared</guid>
+      <pubDate>Wed, 30 Dec 2026 11:05:59 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Revenue Support & Lead Gen]]></category>
+      <description><![CDATA[Operations leaders evaluating lead qualification models face a crowded market with six primary approaches, each trading off speed, cost, control and quality differently. The optimal choice depends on deal size, sales cycle length, internal bandwidth and risk tolerance. Quick Answer: For SMBs and mid-market teams, the best lead qualification alternative balances cost predictability with qualification depth…]]></description>
+      <enclosure url="https://protalkcx.com/uploads/img_20261230_110558_30d0a450.png" length="0" type="image/png" />
+    </item>
+    <item>
+      <title><![CDATA[Best Lead Qualification Services for SaaS Companies]]></title>
+      <link>https://pemlix.com/blog/best-lead-qualification-services-for-saas-companies</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/best-lead-qualification-services-for-saas-companies</guid>
+      <pubDate>Sun, 27 Dec 2026 13:32:51 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Revenue Support & Lead Gen]]></category>
+      <description><![CDATA[Evaluating lead qualification services requires operations leaders at SMB and mid-market companies to look far beyond the initial vendor quote. Across the broader outsourcing market, lead qualification services cost anywhere from USD 50 to USD 600 per qualified lead. Quick Answer: Lead qualification services for SaaS companies typically cost between USD 50 to USD 600 per qualified lead through outsourced providers…]]></description>
+      <enclosure url="https://protalkcx.com/uploads/img_20261227_133250_41c2c8b4.png" length="0" type="image/png" />
+    </item>
+    <item>
+      <title><![CDATA[How to Scale Virtual Assistant Services Without Losing Quality]]></title>
+      <link>https://pemlix.com/blog/how-to-scale-virtual-assistant-services-without-losing-quality</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/how-to-scale-virtual-assistant-services-without-losing-quality</guid>
+      <pubDate>Thu, 24 Dec 2026 13:31:36 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Back-Office & Data Precision]]></category>
+      <description><![CDATA[For SMB and mid-market operations leaders, scaling a business often hits a structural bottleneck: overhead costs, recruiting friction, and the sheer administrative weight of local hiring. As organizations look to grow without compromising output quality, leveraging virtual assistant services has evolved from a tactical freelancing experiment into an enterprise-grade operational strategy. However, scaling a virtual…]]></description>
+      <enclosure url="https://protalkcx.com/uploads/img_20261224_133135_f62d119c.png" length="0" type="image/png" />
+    </item>
+    <item>
+      <title><![CDATA[Virtual Assistant Services Alternatives Compared]]></title>
+      <link>https://pemlix.com/blog/virtual-assistant-services-alternatives-compared</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/virtual-assistant-services-alternatives-compared</guid>
+      <pubDate>Wed, 23 Dec 2026 07:32:59 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Back-Office & Data Precision]]></category>
+      <description><![CDATA[Operations leaders scaling support capacity face a fragmented virtual assistant market where pricing spans from task-based subscriptions to enterprise-grade contracts. The right choice depends on regional talent hubs, role complexity, and engagement structures—not just cost alone. Quick Answer: Virtual assistant services range from $6 to $15 per hour for offshore roles in India and around $1,200 to $1,800 monthly in…]]></description>
+      <enclosure url="https://protalkcx.com/uploads/img_20261223_073259_fb98b22b.jpg" length="0" type="image/jpeg" />
+    </item>
+  </channel>
+</rss>
