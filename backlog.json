@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T14:32:42.013Z",
+ "updatedAt": "2026-12-30T14:45:51.213Z",
  "total": 457,
  "items": [
   {
@@ -50,7 +50,10 @@
    "bucket": "lead-generation",
    "flipboard": true,
    "medium": {
-    "done": false
+    "done": true,
+    "url": "https://medium.com/@Pemlix/measure-lead-qualification-roi-costs-models-metrics-3d4e2304e176",
+    "storyId": "3d4e2304e176",
+    "at": "2026-12-30T14:45:51.213Z"
    },
    "hashnode": {
     "done": false
@@ -69,7 +72,10 @@
    "bucket": "lead-generation",
    "flipboard": true,
    "medium": {
-    "done": false
+    "done": true,
+    "url": "https://medium.com/@Pemlix/signs-you-need-lead-qualification-services-pemlix-a682def2bcea",
+    "storyId": "a682def2bcea",
+    "at": "2026-12-30T14:45:51.213Z"
    },
    "hashnode": {
     "done": false
