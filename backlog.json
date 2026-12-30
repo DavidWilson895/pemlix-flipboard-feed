@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T14:45:51.213Z",
+ "updatedAt": "2026-12-30T14:48:31.235Z",
  "total": 457,
  "items": [
   {
@@ -94,7 +94,10 @@
    "bucket": "ecommerce",
    "flipboard": true,
    "medium": {
-    "done": false
+    "done": true,
+    "url": "https://medium.com/@Pemlix/lead-qualification-services-checklist-for-ecommerce-brands-8e00674b3a8a",
+    "storyId": "8e00674b3a8a",
+    "at": "2026-12-30T14:48:31.235Z"
    },
    "hashnode": {
     "done": false
@@ -113,7 +116,10 @@
    "bucket": "lead-generation",
    "flipboard": true,
    "medium": {
-    "done": false
+    "done": true,
+    "url": "https://medium.com/@Pemlix/lead-qualification-services-mistakes-to-avoid-pemlix-eb396801e4a1",
+    "storyId": "eb396801e4a1",
+    "at": "2026-12-30T14:48:31.235Z"
    },
    "hashnode": {
     "done": false
