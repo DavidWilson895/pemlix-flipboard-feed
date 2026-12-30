@@ -5,7 +5,57 @@
     <link>https://pemlix.com/blog</link>
     <description><![CDATA[Practical AI and human-in-the-loop systems for customer support, sales and B2B operations.]]></description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:27:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:27:31 +0000</lastBuildDate>
     <atom:link href="https://davidwilson895.github.io/pemlix-flipboard-feed/ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[AI vs Outsourced Support: Choosing the Right Model]]></title>
+      <link>https://pemlix.com/blog/ai-customer-support-vs-outsourced-customer-support</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/ai-customer-support-vs-outsourced-customer-support</guid>
+      <pubDate>Sun, 25 Oct 2026 08:36:48 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Customer Experience (CX) Ops]]></category>
+      <description><![CDATA[For small and medium-sized businesses (SMBs), delivering exceptional customer support while managing costs is a constant challenge. Two primary strategies emerge in this landscape: AI-powered customer support and outsourced customer support. Each offers unique advantages, and understanding their differences is crucial for making an informed decision. This guide breaks down the benefits, costs, and ideal use cases…]]></description>
+      <enclosure url="https://images.pexels.com/photos/7681839/pexels-photo-7681839.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[AI vs Human Customer Support: Best Practices for SMBs]]></title>
+      <link>https://pemlix.com/blog/ai-customer-support-vs-human-customer-support</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/ai-customer-support-vs-human-customer-support</guid>
+      <pubDate>Sun, 25 Oct 2026 06:38:24 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Customer Experience (CX) Ops]]></category>
+      <description><![CDATA[The ongoing debate about whether artificial intelligence or human agents are superior for customer support often presents a false dichotomy. Research indicates that businesses do not need to choose one over the other; instead, a hybrid model that leverages the strengths of both AI and human agents yields the best outcomes. According to Nextiva’s CX trends report, 92% of companies have adopted AI in some capacity for…]]></description>
+      <enclosure url="https://images.pexels.com/photos/7681839/pexels-photo-7681839.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[AI vs Outsourcing: Cost Comparison for SMBs in 2025]]></title>
+      <link>https://pemlix.com/blog/ai-vs-outsourcing-which-is-cheaper</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/ai-vs-outsourcing-which-is-cheaper</guid>
+      <pubDate>Sat, 24 Oct 2026 14:36:16 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Process Automation & Delivery Pods]]></category>
+      <description><![CDATA[The traditional outsourcing model—paying $8–$18/hour in Manila or Bengaluru for work that costs $28–$65/hour in the US—is undergoing a fundamental disruption. AI is not simply replacing offshore workers; it is collapsing the entire labor arbitrage equation by asking a different question: which of these tasks need humans at all? The data from 2025–2026 reveals a transitional phase where augmentation dominates…]]></description>
+      <enclosure url="https://images.pexels.com/photos/7845339/pexels-photo-7845339.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[AI vs. Outsourced Customer Service: Balancing Efficiency ...]]></title>
+      <link>https://pemlix.com/blog/ai-customer-service-vs-outsourced-customer-service</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/ai-customer-service-vs-outsourced-customer-service</guid>
+      <pubDate>Thu, 08 Oct 2026 08:31:01 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Customer Experience (CX) Ops]]></category>
+      <description><![CDATA[AI vs. Outsourced Customer Service: Key Differences The debate between AI-driven customer service and traditional outsourced support is intensifying as businesses seek cost efficiency without compromising customer experience. AI offers instant responses, 24/7 availability, and significant cost savings, particularly for handling routine inquiries. However, concerns arise about the potential loss of human touch…]]></description>
+      <enclosure url="https://images.pexels.com/photos/7681839/pexels-photo-7681839.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Human vs AI Support: Balance Efficiency & Experience]]></title>
+      <link>https://pemlix.com/blog/human-support-vs-ai-customer-support</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/human-support-vs-ai-customer-support</guid>
+      <pubDate>Thu, 08 Oct 2026 06:31:17 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Customer Experience (CX) Ops]]></category>
+      <description><![CDATA[Human vs AI Support: Balancing Efficiency & Experience The debate between human and AI customer support is intensifying. While AI offers efficiency and cost savings, human support remains preferred for complex issues. Learn how SMBs can balance both for optimal customer satisfaction and operational efficiency. Understanding the Human vs AI Customer Support Debate In recent years, the debate between human and AI…]]></description>
+      <enclosure url="https://images.pexels.com/photos/7681839/pexels-photo-7681839.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
   </channel>
 </rss>
