@@ -5,7 +5,7 @@
     <link>https://pemlix.com/blog</link>
     <description><![CDATA[Checklists, workflows and operating practices for documenting and improving B2B processes.]]></description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:28:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:28:43 +0000</lastBuildDate>
     <atom:link href="https://davidwilson895.github.io/pemlix-flipboard-feed/process-management.xml" rel="self" type="application/rss+xml" />
     <item>
       <title><![CDATA[Scale HR Administration Outsourcing Without Quality Loss]]></title>
@@ -276,6 +276,66 @@
       <category><![CDATA[Customer Experience (CX) Ops]]></category>
       <description><![CDATA[Weak or inconsistent identity verification at first contact creates significant operational and financial risks for SMBs, including fraud exposure, repeat contacts, and increased average handle time. On November 8, 2026, The New York Times reported that more than $129 million was stolen using AI-driven CEO impersonation. This figure underscores a critical First Contact Resolution (FCR) risk for SMBs: weak or…]]></description>
       <enclosure url="https://images.pexels.com/photos/7709255/pexels-photo-7709255.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Outsource Customer Service Without Losing Quality: SMB Guide]]></title>
+      <link>https://pemlix.com/blog/how-to-outsource-customer-service-without-losing-quality</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/how-to-outsource-customer-service-without-losing-quality</guid>
+      <pubDate>Tue, 08 Sep 2026 09:45:19 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Quality Assurance & Operations]]></category>
+      <description><![CDATA[Why quality matters when outsourcing When 96% of customers abandon a brand after a single bad service encounter, the cost of a single error can outweigh the savings of outsourcing. A recent Zendesk guide shows that 80%+ CSAT and a 30% attrition rate in BPO agents can derail a brand if not managed. The key is to embed quality controls into every phase of the partnership, rather than relying on the structure of the…]]></description>
+      <enclosure url="https://protalkcx.com/uploads/img_20260909_070336_c3ff93a0.jpg" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Mastering Helpdesk SLAs: Reducing First Response Time Under 5 Minutes | Pemlix BPO]]></title>
+      <link>https://pemlix.com/blog/helpdesk-sla-management-first-response-resolution-time</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/helpdesk-sla-management-first-response-resolution-time</guid>
+      <pubDate>Sun, 30 Aug 2026 20:27:27 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Pod]]></dc:creator>
+      <category><![CDATA[SLA Management]]></category>
+      <description><![CDATA[Implement automated escalation tiers and VIP customer queues to maintain 99.8% SLA compliance. Strategic Importance of Mastering Helpdesk SLAs: Reducing First Response Time Under 5 Minutes Customer expectations in 2026 demand instant, empathetic, and highly accurate resolutions. Scaling support operations with dedicated pods ensures your brand consistently meets aggressive SLAs without burdening core engineering or…]]></description>
+      <enclosure url="https://pemlix.com/api/dynamic-banner.php?title=Mastering+Helpdesk+SLAs%3A+Reducing+First+Response+Time+Under+5+Minutes&amp;category=SLA+Management&amp;domain=pemlix.com" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Crisis Management in Support: Managing Outage Communications & Ticket Surges | Pemlix BPO]]></title>
+      <link>https://pemlix.com/blog/crisis-management-outages-incident-communication-bpo</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/crisis-management-outages-incident-communication-bpo</guid>
+      <pubDate>Sun, 30 Aug 2026 20:27:27 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Pod]]></dc:creator>
+      <category><![CDATA[Incident Management]]></category>
+      <description><![CDATA[The operational playbook for communicating system downtime, writing status updates, and defusing customer panic. Strategic Importance of Crisis Management in Support: Managing Outage Communications & Ticket Surges Customer expectations in 2026 demand instant, empathetic, and highly accurate resolutions. Scaling support operations with dedicated pods ensures your brand consistently meets aggressive SLAs without…]]></description>
+      <enclosure url="https://pemlix.com/api/dynamic-banner.php?title=Crisis+Management+in+Support%3A+Managing+Outage+Communications+%26+Ticket+Surges&amp;category=Incident+Management&amp;domain=pemlix.com" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[STIR/SHAKEN Compliance & Spam Shield: How to Maintain 85%+ Connect Rates in 2026 | Pemlix]]></title>
+      <link>https://pemlix.com/blog/stir-shaken-compliance-spam-shield-guide</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/stir-shaken-compliance-spam-shield-guide</guid>
+      <pubDate>Fri, 21 Aug 2026 13:13:10 +0000</pubDate>
+      <dc:creator><![CDATA[Telephony Compliance Team]]></dc:creator>
+      <category><![CDATA[Compliance & Security]]></category>
+      <description><![CDATA[Why Answer Rates Are Plunging Across the Industry With analytics engines deployed by AT&T, Verizon, and T-Mobile, numbers that make excessive unverified calls are quickly flagged with 'Spam Risk' and 'Scam Likely' warnings, dropping connect rates below 10%. ProTalk CX STIR/SHAKEN Protection Suite: Full A-Level Attestation: Digital certificates cryptographically verify that your organization is authorized to use the…]]></description>
+      <enclosure url="https://pemlix.com/api/dynamic-banner.php?title=STIR%2FSHAKEN+Compliance+%26+Spam+Shield%3A+How+to+Maintain+85%25%2B+Connect+Rates+in+2026&amp;category=Compliance+%26+Security&amp;domain=pemlix.com" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Scaling SMB Operations: Why Hybrid Managed Support Outperforms Traditional BPO | Pemlix]]></title>
+      <link>https://pemlix.com/blog/scaling-smb-operations-hybrid-managed-support</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/scaling-smb-operations-hybrid-managed-support</guid>
+      <pubDate>Fri, 21 Aug 2026 11:16:20 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Strategy Team]]></dc:creator>
+      <category><![CDATA[Operations & Scale]]></category>
+      <description><![CDATA[The Paradigm Shift in SMB Outsourcing In 2026, scaling businesses face a critical operational challenge: maintaining brand quality while expanding customer support and back-office capacity. 1. The Hidden Costs of Legacy BPOs Traditional call center outsourcing frequently leads to siloed teams, inconsistent training, and broken customer feedback loops. 2. Dedicated Pods with Direct Oversight By pairing skilled…]]></description>
+      <enclosure url="https://pemlix.com/api/dynamic-banner.php?title=Scaling+SMB+Operations%3A+Why+Hybrid+Managed+Support+Outperforms+Traditional+BPO&amp;category=Operations+%26+Scale&amp;domain=pemlix.com" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[Scaling SMB Operations with Managed BPO & Customer Support Pods]]></title>
+      <link>https://pemlix.com/blog/scaling-smb-operations-managed-bpo-support-pods</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/scaling-smb-operations-managed-bpo-support-pods</guid>
+      <pubDate>Thu, 20 Aug 2026 16:42:09 +0000</pubDate>
+      <dc:creator><![CDATA[Sarah Jenkins, VP of Client Operations]]></dc:creator>
+      <category><![CDATA[Operations & BPO]]></category>
+      <description><![CDATA[The Scaling Bottleneck for Growing Businesses As customer acquisition accelerates, managing incoming inquiries, ticket backlogs, and CRM hygiene can quickly overwhelm founding teams and core staff. The Dedicated Delivery Pod Advantage Managed outsourcing pods combine trained domain specialists with quality assurance leads and real-time KPI dashboards, delivering enterprise-grade support at a fraction of domestic…]]></description>
+      <enclosure url="https://pemlix.com/api/dynamic-banner.php?title=Scaling+SMB+Operations+with+Managed+BPO+%26+Customer+Support+Pods&amp;category=Operations+%26+BPO&amp;domain=pemlix.com" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
