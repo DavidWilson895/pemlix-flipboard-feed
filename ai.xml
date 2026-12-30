@@ -5,7 +5,7 @@
     <link>https://pemlix.com/blog</link>
     <description><![CDATA[Practical AI and human-in-the-loop systems for customer support, sales and B2B operations.]]></description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:28:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:28:39 +0000</lastBuildDate>
     <atom:link href="https://davidwilson895.github.io/pemlix-flipboard-feed/ai.xml" rel="self" type="application/rss+xml" />
     <item>
       <title><![CDATA[AI vs Outsourced Support: Choosing the Right Model]]></title>
@@ -56,6 +56,36 @@
       <category><![CDATA[Customer Experience (CX) Ops]]></category>
       <description><![CDATA[Human vs AI Support: Balancing Efficiency & Experience The debate between human and AI customer support is intensifying. While AI offers efficiency and cost savings, human support remains preferred for complex issues. Learn how SMBs can balance both for optimal customer satisfaction and operational efficiency. Understanding the Human vs AI Customer Support Debate In recent years, the debate between human and AI…]]></description>
       <enclosure url="https://images.pexels.com/photos/7681839/pexels-photo-7681839.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[AI, Pricing & Inclusion: Practical SMB Operations Guide]]></title>
+      <link>https://pemlix.com/blog/ai-pricing-inclusion-smb-operations-guide</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/ai-pricing-inclusion-smb-operations-guide</guid>
+      <pubDate>Mon, 07 Sep 2026 13:18:31 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Operations & BPO]]></category>
+      <description><![CDATA[Small‑ and medium‑size businesses face three recurring pressures: the need to handle more customer interactions, the demand for clear pricing, and the expectation of inclusive, bias‑free service. When these pressures intersect, the margin for error narrows dramatically. This guide translates recent academic, industry and regulatory observations into a set of actionable practices that keep operations scalable…]]></description>
+      <enclosure url="https://images.pexels.com/photos/6192762/pexels-photo-6192762.jpeg?auto=compress&amp;cs=tinysrgb&amp;dpr=2&amp;h=650&amp;w=940" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[AI-Assisted Customer Service: Empowering Support Reps with Generative AI | Pemlix BPO]]></title>
+      <link>https://pemlix.com/blog/ai-assisted-customer-service-human-in-the-loop</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/ai-assisted-customer-service-human-in-the-loop</guid>
+      <pubDate>Sun, 30 Aug 2026 20:27:27 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Pod]]></dc:creator>
+      <category><![CDATA[AI in CX]]></category>
+      <description><![CDATA[Combine generative AI response suggestions with human empathy to double ticket resolution speed. Strategic Importance of AI-Assisted Customer Service: Empowering Support Reps with Generative AI Customer expectations in 2026 demand instant, empathetic, and highly accurate resolutions. Scaling support operations with dedicated pods ensures your brand consistently meets aggressive SLAs without burdening core…]]></description>
+      <enclosure url="https://pemlix.com/api/dynamic-banner.php?title=AI-Assisted+Customer+Service%3A+Empowering+Support+Reps+with+Generative+AI&amp;category=AI+in+CX&amp;domain=pemlix.com" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title><![CDATA[The Definitive Guide to Predictive Dialing & Answering Machine Detection (AMD) | Pemlix]]></title>
+      <link>https://pemlix.com/blog/predictive-dialing-amd-algorithms-deep-dive</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/predictive-dialing-amd-algorithms-deep-dive</guid>
+      <pubDate>Fri, 21 Aug 2026 13:13:10 +0000</pubDate>
+      <dc:creator><![CDATA[AI Research Lab]]></dc:creator>
+      <category><![CDATA[AI Telephony]]></category>
+      <description><![CDATA[The Mathematics of High-Performance Dialing A true predictive dialer is not just an automated dialer; it is a statistical pacing engine that models agent handle times (AHT), answer probability distributions, and carrier ringing latencies to place calls before an agent even finishes their current conversation. How Neural AMD Works: Traditional dialers rely on silence duration, often causing 3–5 seconds of awkward…]]></description>
+      <enclosure url="https://pemlix.com/api/dynamic-banner.php?title=The+Definitive+Guide+to+Predictive+Dialing+%26+Answering+Machine+Detection+%28AMD%29&amp;category=AI+Telephony&amp;domain=pemlix.com" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
