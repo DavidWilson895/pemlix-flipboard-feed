@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title><![CDATA[E-commerce Operations Playbook — Pemlix]]></title>
+    <link>https://pemlix.com/blog</link>
+    <description><![CDATA[Lead generation and outsourcing playbooks for e-commerce brands.]]></description>
+    <language>en-gb</language>
+    <lastBuildDate>Wed, 30 Dec 2026 14:02:41 +0000</lastBuildDate>
+    <atom:link href="https://davidwilson895.github.io/pemlix-flipboard-feed/ecommerce.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[Lead Qualification Services Checklist for Ecommerce Brands]]></title>
+      <link>https://pemlix.com/blog/lead-qualification-services-checklist-for-ecommerce-brands</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/lead-qualification-services-checklist-for-ecommerce-brands</guid>
+      <pubDate>Tue, 29 Dec 2026 07:31:49 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Revenue Support & Lead Gen]]></category>
+      <description><![CDATA[Evaluating lead qualification services requires SMB and mid-market operations leaders to look far beyond the initial vendor quote. Across the outsourcing market, lead qualification services cost anywhere from USD 50 to USD 600 per qualified lead. SalesHive’s benchmarking puts blended B2B qualification programs between USD 84 and USD 400 per qualified lead, while retainer-based programs typically run USD 2,500 to USD…]]></description>
+      <enclosure url="https://protalkcx.com/uploads/img_20261229_073149_0a7bf479.png" length="0" type="image/png" />
+    </item>
+    <item>
+      <title><![CDATA[Virtual Assistant Services Checklist for Ecommerce Brands]]></title>
+      <link>https://pemlix.com/blog/virtual-assistant-services-checklist-for-ecommerce-brands</link>
+      <guid isPermaLink="true">https://pemlix.com/blog/virtual-assistant-services-checklist-for-ecommerce-brands</guid>
+      <pubDate>Mon, 21 Dec 2026 13:34:57 +0000</pubDate>
+      <dc:creator><![CDATA[Pemlix Operations Team]]></dc:creator>
+      <category><![CDATA[Customer Experience (CX) Ops]]></category>
+      <description><![CDATA[Ecommerce operations move at the speed of digital transactions—orders, inquiries, listings, inventory, and marketing all require real-time attention. Yet hiring full-time staff for every function inflates fixed overhead and slows scaling. Virtual assistants have become the operational lever for SMB and mid-market brands that need to stay lean while competing on customer experience. In 2026, a dedicated virtual…]]></description>
+      <enclosure url="https://protalkcx.com/uploads/img_20261221_133457_99f51b9b.png" length="0" type="image/png" />
+    </item>
+  </channel>
+</rss>
